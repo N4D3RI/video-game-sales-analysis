@@ -4,8 +4,6 @@ Ice is a fictional online game retailer trying to decide where to put its 2017 a
 
 Short version of what came out of it: yes, quite a lot, and the regional differences are large enough that a single global ad strategy would waste money.
 
-Completed as the Sprint 6 integrated case study in the TripleTen Data Science and ML program, reviewed and approved.
-
 ## The data
 
 `games.csv`, 16,715 rows and 11 columns covering name, platform, release year, genre, sales in four regions, critic score, user score and ESRB rating.
@@ -121,3 +119,8 @@ jupyter notebook notebook.ipynb
 ```
 
 The notebook expects the dataset at `/datasets/games.csv`. Change the `pd.read_csv(...)` call in the loading cell if yours lives elsewhere.
+
+---
+
+Originally built during the TripleTen Data Science and ML program.
+Code is [MIT](LICENSE).
